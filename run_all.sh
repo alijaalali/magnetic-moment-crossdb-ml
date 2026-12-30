@@ -12,7 +12,8 @@ for s in phase1_pipeline subgroup_variance_controlled hubbard_u_feature \
          targeted_finetuning finetuning_extended_scale finetuning_more_seeds \
          multimodel_panel multimodel_panel_extended nemad_ordering_validation \
          mp_jarvis_nemad_direct_comparison selective_prediction \
-         make_figures make_graphical_abstract; do
+         20_extended_analysis_suite 21_build_extended_figures \
+         make_figures 22_graphical_abstract_version1 22b_graphical_abstract_version2; do
   echo "== $s"
   $PY $s.py
 done

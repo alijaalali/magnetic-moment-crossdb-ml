@@ -1,0 +1,63 @@
+{
+  "features": [
+    "MagpieData mean GSmagmom",
+    "MagpieData avg_dev GSmagmom",
+    "MagpieData avg_dev NfUnfilled",
+    "MagpieData mean NfUnfilled",
+    "MagpieData maximum CovalentRadius",
+    "MagpieData mean NdUnfilled",
+    "MagpieData maximum NfUnfilled",
+    "MagpieData range GSmagmom",
+    "MagpieData maximum MeltingT",
+    "MagpieData range NfUnfilled"
+  ],
+  "S1": [
+    0.005547023302427017,
+    0.03018923422446739,
+    0.3314267975492936,
+    0.004307838127911844,
+    0.00569253432634768,
+    0.02519607555334793,
+    0.03718309954383423,
+    -4.471089617134666e-05,
+    0.33243809683170195,
+    0.007722685744539375
+  ],
+  "S1_conf": [
+    0.012228762365095907,
+    0.03035915007377998,
+    0.09744731568332274,
+    0.025107414324070924,
+    0.04454422591142142,
+    0.03435389637972709,
+    0.07329975309699382,
+    0.0003520457732563684,
+    0.09681553795843333,
+    0.029396301089848562
+  ],
+  "ST": [
+    0.01069499126213722,
+    0.037861258205234054,
+    0.40448773927280934,
+    0.02308370854905367,
+    0.05011149408825936,
+    0.04281600027165377,
+    0.14026235292471312,
+    3.198738981543039e-06,
+    0.3558959799015198,
+    0.04015346802315104
+  ],
+  "ST_conf": [
+    0.004073647835352286,
+    0.011532777091848015,
+    0.08943604632283472,
+    0.008967690249579014,
+    0.01406403308864246,
+    0.013091173297429462,
+    0.032935035134159144,
+    7.899719091449523e-07,
+    0.08188446870235405,
+    0.008885495442837399
+  ],
+  "note": "Computed on the 10 features with the largest mean |SHAP| for the primary GBM (MP-trained, evaluated at JARVIS zero-shot). All 10 are continuous Magpie composition statistics (not one-hot/categorical), so a continuous Saltelli sampling scheme is methodologically appropriate here; the categorical database-identity flag used in the multi-task remedy (Section 3.8/Methods) is NOT included in this sensitivity analysis for exactly that reason."
+}

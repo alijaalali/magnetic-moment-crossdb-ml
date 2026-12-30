@@ -1,0 +1,1438 @@
+{
+  "GBM": {
+    "mp_internal": {
+      "n": 14893,
+      "mae": 0.07303991074843906,
+      "r2": 0.8643321925342031,
+      "rmse": 0.15560410109483638
+    },
+    "jarvis_internal": {
+      "n": 12553,
+      "mae": 0.06991047157943527,
+      "r2": 0.6146162897409189,
+      "rmse": 0.1471053375495999
+    },
+    "mp_to_jarvis": {
+      "n": 62763,
+      "mae": 0.09321984875501509,
+      "r2": 0.017823865439656528,
+      "rmse": 0.2339266461897501
+    },
+    "jarvis_to_mp": {
+      "n": 74461,
+      "mae": 0.13624277912012275,
+      "r2": 0.30673412626710284,
+      "rmse": 0.3700216296224583
+    },
+    "subgroup_mp_to_jarvis": {
+      "correlated_electron": {
+        "n": 20790,
+        "mae": 0.16677359789442867,
+        "target_std": 0.3213679666139853,
+        "mae_over_target_std": 0.5189490404149416
+      },
+      "non_correlated": {
+        "n": 41973,
+        "mae": 0.05678732202096204,
+        "target_std": 0.1574495377612389,
+        "mae_over_target_std": 0.36066998244908155
+      }
+    },
+    "subgroup_jarvis_to_mp": {
+      "correlated_electron": {
+        "n": 29716,
+        "mae": 0.18919826087798985,
+        "target_std": 0.42581225836728287,
+        "mae_over_target_std": 0.44432318976312224
+      },
+      "non_correlated": {
+        "n": 44745,
+        "mae": 0.10107404303973884,
+        "target_std": 0.4355970766995596,
+        "mae_over_target_std": 0.23203563211571257
+      }
+    },
+    "macro_weighted_mp_to_jarvis": {
+      "weighted_mae": 0.09321984875501509,
+      "macro_mae": 0.11178045995769535,
+      "subgroup": {
+        "correlated_electron": {
+          "n": 20790,
+          "mae": 0.16677359789442867,
+          "target_std": 0.3213679666139853,
+          "mae_over_target_std": 0.5189490404149416
+        },
+        "non_correlated": {
+          "n": 41973,
+          "mae": 0.05678732202096204,
+          "target_std": 0.1574495377612389,
+          "mae_over_target_std": 0.36066998244908155
+        }
+      }
+    },
+    "macro_weighted_jarvis_to_mp": {
+      "weighted_mae": 0.13624277912012275,
+      "macro_mae": 0.14513615195886434,
+      "subgroup": {
+        "correlated_electron": {
+          "n": 29716,
+          "mae": 0.18919826087798985,
+          "target_std": 0.42581225836728287,
+          "mae_over_target_std": 0.44432318976312224
+        },
+        "non_correlated": {
+          "n": 44745,
+          "mae": 0.10107404303973884,
+          "target_std": 0.4355970766995596,
+          "mae_over_target_std": 0.23203563211571257
+        }
+      }
+    },
+    "degradation_ratio_mp_to_jarvis": 1.2762864548955832,
+    "degradation_ratio_jarvis_to_mp": 1.948817910136937,
+    "fit_time_seconds_total_4_fits": 1077.4318678379059,
+    "capped": false
+  },
+  "XGBoost": {
+    "mp_internal": {
+      "n": 14893,
+      "mae": 0.07433035684112844,
+      "r2": 0.8616557111562868,
+      "rmse": 0.15713149894881936
+    },
+    "jarvis_internal": {
+      "n": 12553,
+      "mae": 0.06957454207758482,
+      "r2": 0.6145284200276623,
+      "rmse": 0.14712210702734674
+    },
+    "mp_to_jarvis": {
+      "n": 62763,
+      "mae": 0.092835149907574,
+      "r2": 0.023426461490200556,
+      "rmse": 0.2332585018487969
+    },
+    "jarvis_to_mp": {
+      "n": 74461,
+      "mae": 0.1351902069136109,
+      "r2": 0.3019221098725412,
+      "rmse": 0.3713035844649916
+    },
+    "subgroup_mp_to_jarvis": {
+      "correlated_electron": {
+        "n": 20790,
+        "mae": 0.16624154814351735,
+        "target_std": 0.3213679666139853,
+        "mae_over_target_std": 0.5172934623667711
+      },
+      "non_correlated": {
+        "n": 41973,
+        "mae": 0.05647560879006362,
+        "target_std": 0.1574495377612389,
+        "mae_over_target_std": 0.35869021651689376
+      }
+    },
+    "subgroup_jarvis_to_mp": {
+      "correlated_electron": {
+        "n": 29716,
+        "mae": 0.18884012364128758,
+        "target_std": 0.42581225836728287,
+        "mae_over_target_std": 0.4434821213587613
+      },
+      "non_correlated": {
+        "n": 44745,
+        "mae": 0.09956028344775684,
+        "target_std": 0.4355970766995596,
+        "mae_over_target_std": 0.2285604949466308
+      }
+    },
+    "macro_weighted_mp_to_jarvis": {
+      "weighted_mae": 0.092835149907574,
+      "macro_mae": 0.11135857846679048,
+      "subgroup": {
+        "correlated_electron": {
+          "n": 20790,
+          "mae": 0.16624154814351735,
+          "target_std": 0.3213679666139853,
+          "mae_over_target_std": 0.5172934623667711
+        },
+        "non_correlated": {
+          "n": 41973,
+          "mae": 0.05647560879006362,
+          "target_std": 0.1574495377612389,
+          "mae_over_target_std": 0.35869021651689376
+        }
+      }
+    },
+    "macro_weighted_jarvis_to_mp": {
+      "weighted_mae": 0.1351902069136109,
+      "macro_mae": 0.1442002035445222,
+      "subgroup": {
+        "correlated_electron": {
+          "n": 29716,
+          "mae": 0.18884012364128758,
+          "target_std": 0.42581225836728287,
+          "mae_over_target_std": 0.4434821213587613
+        },
+        "non_correlated": {
+          "n": 44745,
+          "mae": 0.09956028344775684,
+          "target_std": 0.4355970766995596,
+          "mae_over_target_std": 0.2285604949466308
+        }
+      }
+    },
+    "degradation_ratio_mp_to_jarvis": 1.248953373195788,
+    "degradation_ratio_jarvis_to_mp": 1.9430987668284747,
+    "fit_time_seconds_total_4_fits": 5.509684324264526,
+    "capped": false
+  },
+  "LightGBM": {
+    "mp_internal": {
+      "n": 14893,
+      "mae": 0.07430633950714981,
+      "r2": 0.8601411348214981,
+      "rmse": 0.15798928580850594
+    },
+    "jarvis_internal": {
+      "n": 12553,
+      "mae": 0.06960650327384257,
+      "r2": 0.6142765237928434,
+      "rmse": 0.1471701695231982
+    },
+    "mp_to_jarvis": {
+      "n": 62763,
+      "mae": 0.09302278128610308,
+      "r2": 0.04159296079451713,
+      "rmse": 0.2310787465875236
+    },
+    "jarvis_to_mp": {
+      "n": 74461,
+      "mae": 0.13703969070892053,
+      "r2": 0.26034059294050704,
+      "rmse": 0.38220212099564144
+    },
+    "subgroup_mp_to_jarvis": {
+      "correlated_electron": {
+        "n": 20790,
+        "mae": 0.166516430482212,
+        "target_std": 0.3213679666139853,
+        "mae_over_target_std": 0.5181488131398767
+      },
+      "non_correlated": {
+        "n": 41973,
+        "mae": 0.0566200231609487,
+        "target_std": 0.1574495377612389,
+        "mae_over_target_std": 0.3596074270272483
+      }
+    },
+    "subgroup_jarvis_to_mp": {
+      "correlated_electron": {
+        "n": 29716,
+        "mae": 0.18954685927644774,
+        "target_std": 0.42581225836728287,
+        "mae_over_target_std": 0.44514185665588507
+      },
+      "non_correlated": {
+        "n": 44745,
+        "mae": 0.10216868788955212,
+        "target_std": 0.4355970766995596,
+        "mae_over_target_std": 0.23454860777226932
+      }
+    },
+    "macro_weighted_mp_to_jarvis": {
+      "weighted_mae": 0.09302278128610308,
+      "macro_mae": 0.11156822682158035,
+      "subgroup": {
+        "correlated_electron": {
+          "n": 20790,
+          "mae": 0.166516430482212,
+          "target_std": 0.3213679666139853,
+          "mae_over_target_std": 0.5181488131398767
+        },
+        "non_correlated": {
+          "n": 41973,
+          "mae": 0.0566200231609487,
+          "target_std": 0.1574495377612389,
+          "mae_over_target_std": 0.3596074270272483
+        }
+      }
+    },
+    "macro_weighted_jarvis_to_mp": {
+      "weighted_mae": 0.13703969070892053,
+      "macro_mae": 0.14585777358299992,
+      "subgroup": {
+        "correlated_electron": {
+          "n": 29716,
+          "mae": 0.18954685927644774,
+          "target_std": 0.42581225836728287,
+          "mae_over_target_std": 0.44514185665588507
+        },
+        "non_correlated": {
+          "n": 44745,
+          "mae": 0.10216868788955212,
+          "target_std": 0.4355970766995596,
+          "mae_over_target_std": 0.23454860777226932
+        }
+      }
+    },
+    "degradation_ratio_mp_to_jarvis": 1.2518821664893394,
+    "degradation_ratio_jarvis_to_mp": 1.9687771151179012,
+    "fit_time_seconds_total_4_fits": 5.763503074645996,
+    "capped": false
+  },
+  "CatBoost": {
+    "mp_internal": {
+      "n": 14893,
+      "mae": 0.07526351481095457,
+      "r2": 0.8632602328532561,
+      "rmse": 0.15621763326513194
+    },
+    "jarvis_internal": {
+      "n": 12553,
+      "mae": 0.07082237317303532,
+      "r2": 0.606047479405575,
+      "rmse": 0.14873175271823394
+    },
+    "mp_to_jarvis": {
+      "n": 62763,
+      "mae": 0.09306305722740124,
+      "r2": 0.04325281530270142,
+      "rmse": 0.23087855851653444
+    },
+    "jarvis_to_mp": {
+      "n": 74461,
+      "mae": 0.13559258000069338,
+      "r2": 0.29920051163987726,
+      "rmse": 0.3720266815297308
+    },
+    "subgroup_mp_to_jarvis": {
+      "correlated_electron": {
+        "n": 20790,
+        "mae": 0.16496265756250975,
+        "target_std": 0.3213679666139853,
+        "mae_over_target_std": 0.5133139413383303
+      },
+      "non_correlated": {
+        "n": 41973,
+        "mae": 0.057449860863860266,
+        "target_std": 0.1574495377612389,
+        "mae_over_target_std": 0.36487792648193684
+      }
+    },
+    "subgroup_jarvis_to_mp": {
+      "correlated_electron": {
+        "n": 29716,
+        "mae": 0.18944917173184236,
+        "target_std": 0.42581225836728287,
+        "mae_over_target_std": 0.4449124420660376
+      },
+      "non_correlated": {
+        "n": 44745,
+        "mae": 0.09982539975970951,
+        "target_std": 0.4355970766995596,
+        "mae_over_target_std": 0.2291691223367901
+      }
+    },
+    "macro_weighted_mp_to_jarvis": {
+      "weighted_mae": 0.09306305722740124,
+      "macro_mae": 0.111206259213185,
+      "subgroup": {
+        "correlated_electron": {
+          "n": 20790,
+          "mae": 0.16496265756250975,
+          "target_std": 0.3213679666139853,
+          "mae_over_target_std": 0.5133139413383303
+        },
+        "non_correlated": {
+          "n": 41973,
+          "mae": 0.057449860863860266,
+          "target_std": 0.1574495377612389,
+          "mae_over_target_std": 0.36487792648193684
+        }
+      }
+    },
+    "macro_weighted_jarvis_to_mp": {
+      "weighted_mae": 0.13559258000069338,
+      "macro_mae": 0.14463728574577595,
+      "subgroup": {
+        "correlated_electron": {
+          "n": 29716,
+          "mae": 0.18944917173184236,
+          "target_std": 0.42581225836728287,
+          "mae_over_target_std": 0.4449124420660376
+        },
+        "non_correlated": {
+          "n": 44745,
+          "mae": 0.09982539975970951,
+          "target_std": 0.4355970766995596,
+          "mae_over_target_std": 0.2291691223367901
+        }
+      }
+    },
+    "degradation_ratio_mp_to_jarvis": 1.2364962951990113,
+    "degradation_ratio_jarvis_to_mp": 1.914544428911039,
+    "fit_time_seconds_total_4_fits": 14.418055772781372,
+    "capped": false
+  },
+  "RandomForest": {
+    "mp_internal": {
+      "n": 14893,
+      "mae": 0.07105826900804361,
+      "r2": 0.8487521297248912,
+      "rmse": 0.16429610584179571
+    },
+    "jarvis_internal": {
+      "n": 12553,
+      "mae": 0.06589343932900489,
+      "r2": 0.6216935763478981,
+      "rmse": 0.14574833828554806
+    },
+    "mp_to_jarvis": {
+      "n": 62763,
+      "mae": 0.08951388651137018,
+      "r2": -0.04414049649555074,
+      "rmse": 0.24119287581528795
+    },
+    "jarvis_to_mp": {
+      "n": 74461,
+      "mae": 0.13688274067483297,
+      "r2": 0.24747421509506917,
+      "rmse": 0.385511992827114
+    },
+    "subgroup_mp_to_jarvis": {
+      "correlated_electron": {
+        "n": 20790,
+        "mae": 0.1641655458382742,
+        "target_std": 0.3213679666139853,
+        "mae_over_target_std": 0.5108335705265343
+      },
+      "non_correlated": {
+        "n": 41973,
+        "mae": 0.052537544639063335,
+        "target_std": 0.1574495377612389,
+        "mae_over_target_std": 0.3336786210114685
+      }
+    },
+    "subgroup_jarvis_to_mp": {
+      "correlated_electron": {
+        "n": 29716,
+        "mae": 0.18969639394006949,
+        "target_std": 0.42581225836728287,
+        "mae_over_target_std": 0.44549303175872296
+      },
+      "non_correlated": {
+        "n": 44745,
+        "mae": 0.10180819557639138,
+        "target_std": 0.4355970766995596,
+        "mae_over_target_std": 0.23372102574189363
+      }
+    },
+    "macro_weighted_mp_to_jarvis": {
+      "weighted_mae": 0.08951388651137018,
+      "macro_mae": 0.10835154523866877,
+      "subgroup": {
+        "correlated_electron": {
+          "n": 20790,
+          "mae": 0.1641655458382742,
+          "target_std": 0.3213679666139853,
+          "mae_over_target_std": 0.5108335705265343
+        },
+        "non_correlated": {
+          "n": 41973,
+          "mae": 0.052537544639063335,
+          "target_std": 0.1574495377612389,
+          "mae_over_target_std": 0.3336786210114685
+        }
+      }
+    },
+    "macro_weighted_jarvis_to_mp": {
+      "weighted_mae": 0.13688274067483297,
+      "macro_mae": 0.14575229475823043,
+      "subgroup": {
+        "correlated_electron": {
+          "n": 29716,
+          "mae": 0.18969639394006949,
+          "target_std": 0.42581225836728287,
+          "mae_over_target_std": 0.44549303175872296
+        },
+        "non_correlated": {
+          "n": 44745,
+          "mae": 0.10180819557639138,
+          "target_std": 0.4355970766995596,
+          "mae_over_target_std": 0.23372102574189363
+        }
+      }
+    },
+    "degradation_ratio_mp_to_jarvis": 1.2597251208193299,
+    "degradation_ratio_jarvis_to_mp": 2.0773348920425847,
+    "fit_time_seconds_total_4_fits": 496.65939497947693,
+    "capped": false
+  },
+  "ExtraTrees": {
+    "mp_internal": {
+      "n": 14893,
+      "mae": 0.07688028108091687,
+      "r2": 0.8552842521870445,
+      "rmse": 0.16070912348079183
+    },
+    "jarvis_internal": {
+      "n": 12553,
+      "mae": 0.06879714716780543,
+      "r2": 0.6105286384974593,
+      "rmse": 0.1478834311832899
+    },
+    "mp_to_jarvis": {
+      "n": 62763,
+      "mae": 0.09286883147031662,
+      "r2": 0.06765669936456231,
+      "rmse": 0.22791501273424644
+    },
+    "jarvis_to_mp": {
+      "n": 74461,
+      "mae": 0.1340472545738207,
+      "r2": 0.3569550791430399,
+      "rmse": 0.3563673080208893
+    },
+    "subgroup_mp_to_jarvis": {
+      "correlated_electron": {
+        "n": 20790,
+        "mae": 0.16225978351785678,
+        "target_std": 0.3213679666139853,
+        "mae_over_target_std": 0.5049034140753578
+      },
+      "non_correlated": {
+        "n": 41973,
+        "mae": 0.05849821481035998,
+        "target_std": 0.1574495377612389,
+        "mae_over_target_std": 0.3715362753180539
+      }
+    },
+    "subgroup_jarvis_to_mp": {
+      "correlated_electron": {
+        "n": 29716,
+        "mae": 0.19394252326988246,
+        "target_std": 0.42581225836728287,
+        "mae_over_target_std": 0.4554648661678453
+      },
+      "non_correlated": {
+        "n": 44745,
+        "mae": 0.09426967485380343,
+        "target_std": 0.4355970766995596,
+        "mae_over_target_std": 0.21641484733567942
+      }
+    },
+    "macro_weighted_mp_to_jarvis": {
+      "weighted_mae": 0.09286883147031662,
+      "macro_mae": 0.11037899916410837,
+      "subgroup": {
+        "correlated_electron": {
+          "n": 20790,
+          "mae": 0.16225978351785678,
+          "target_std": 0.3213679666139853,
+          "mae_over_target_std": 0.5049034140753578
+        },
+        "non_correlated": {
+          "n": 41973,
+          "mae": 0.05849821481035998,
+          "target_std": 0.1574495377612389,
+          "mae_over_target_std": 0.3715362753180539
+        }
+      }
+    },
+    "macro_weighted_jarvis_to_mp": {
+      "weighted_mae": 0.1340472545738207,
+      "macro_mae": 0.14410609906184293,
+      "subgroup": {
+        "correlated_electron": {
+          "n": 29716,
+          "mae": 0.19394252326988246,
+          "target_std": 0.42581225836728287,
+          "mae_over_target_std": 0.4554648661678453
+        },
+        "non_correlated": {
+          "n": 44745,
+          "mae": 0.09426967485380343,
+          "target_std": 0.4355970766995596,
+          "mae_over_target_std": 0.21641484733567942
+        }
+      }
+    },
+    "degradation_ratio_mp_to_jarvis": 1.2079668565801902,
+    "degradation_ratio_jarvis_to_mp": 1.9484420516284133,
+    "fit_time_seconds_total_4_fits": 225.96127939224243,
+    "capped": false
+  },
+  "AdaBoost": {
+    "mp_internal": {
+      "n": 14893,
+      "mae": 0.2259208558803351,
+      "r2": 0.48967088697497607,
+      "rmse": 0.3017920590064333
+    },
+    "jarvis_internal": {
+      "n": 12553,
+      "mae": 0.1728203010768409,
+      "r2": 0.09682817650555475,
+      "rmse": 0.22519925231214882
+    },
+    "mp_to_jarvis": {
+      "n": 62763,
+      "mae": 0.2282786338837214,
+      "r2": -0.6833650975907084,
+      "rmse": 0.3062486373402432
+    },
+    "jarvis_to_mp": {
+      "n": 74461,
+      "mae": 0.21483645414703945,
+      "r2": 0.16430529749751532,
+      "rmse": 0.4062571568981262
+    },
+    "subgroup_mp_to_jarvis": {
+      "correlated_electron": {
+        "n": 20790,
+        "mae": 0.29772958259653665,
+        "target_std": 0.3213679666139853,
+        "mae_over_target_std": 0.9264444920677418
+      },
+      "non_correlated": {
+        "n": 41973,
+        "mae": 0.19387829977037652,
+        "target_std": 0.1574495377612389,
+        "mae_over_target_std": 1.2313678561850037
+      }
+    },
+    "subgroup_jarvis_to_mp": {
+      "correlated_electron": {
+        "n": 29716,
+        "mae": 0.2584143930986524,
+        "target_std": 0.42581225836728287,
+        "mae_over_target_std": 0.6068740108363859
+      },
+      "non_correlated": {
+        "n": 44745,
+        "mae": 0.18589552144201926,
+        "target_std": 0.4355970766995596,
+        "mae_over_target_std": 0.426760259390435
+      }
+    },
+    "macro_weighted_mp_to_jarvis": {
+      "weighted_mae": 0.2282786338837214,
+      "macro_mae": 0.24580394118345658,
+      "subgroup": {
+        "correlated_electron": {
+          "n": 20790,
+          "mae": 0.29772958259653665,
+          "target_std": 0.3213679666139853,
+          "mae_over_target_std": 0.9264444920677418
+        },
+        "non_correlated": {
+          "n": 41973,
+          "mae": 0.19387829977037652,
+          "target_std": 0.1574495377612389,
+          "mae_over_target_std": 1.2313678561850037
+        }
+      }
+    },
+    "macro_weighted_jarvis_to_mp": {
+      "weighted_mae": 0.21483645414703945,
+      "macro_mae": 0.22215495727033582,
+      "subgroup": {
+        "correlated_electron": {
+          "n": 29716,
+          "mae": 0.2584143930986524,
+          "target_std": 0.42581225836728287,
+          "mae_over_target_std": 0.6068740108363859
+        },
+        "non_correlated": {
+          "n": 44745,
+          "mae": 0.18589552144201926,
+          "target_std": 0.4355970766995596,
+          "mae_over_target_std": 0.426760259390435
+        }
+      }
+    },
+    "degradation_ratio_mp_to_jarvis": 1.0104363007753263,
+    "degradation_ratio_jarvis_to_mp": 1.2431204714283939,
+    "fit_time_seconds_total_4_fits": 644.3387017250061,
+    "capped": false
+  },
+  "MLP": {
+    "mp_internal": {
+      "n": 14893,
+      "mae": 0.08368002341741423,
+      "r2": 0.8404417868671911,
+      "rmse": 0.16874939243950324
+    },
+    "jarvis_internal": {
+      "n": 12553,
+      "mae": 0.07181277674363686,
+      "r2": 0.5961732184184638,
+      "rmse": 0.15058416773412298
+    },
+    "mp_to_jarvis": {
+      "n": 62763,
+      "mae": 0.09756449917446954,
+      "r2": -0.09317953132379841,
+      "rmse": 0.24679181471746173
+    },
+    "jarvis_to_mp": {
+      "n": 74461,
+      "mae": 0.1426157985117937,
+      "r2": 0.23931669321369875,
+      "rmse": 0.38759587210736524
+    },
+    "subgroup_mp_to_jarvis": {
+      "correlated_electron": {
+        "n": 20790,
+        "mae": 0.16020459933118997,
+        "target_std": 0.3213679666139853,
+        "mae_over_target_std": 0.4985083019292383
+      },
+      "non_correlated": {
+        "n": 41973,
+        "mae": 0.06653770379986637,
+        "target_std": 0.1574495377612389,
+        "mae_over_target_std": 0.42259700946703377
+      }
+    },
+    "subgroup_jarvis_to_mp": {
+      "correlated_electron": {
+        "n": 29716,
+        "mae": 0.18998048181104635,
+        "target_std": 0.42581225836728287,
+        "mae_over_target_std": 0.4461601987211447
+      },
+      "non_correlated": {
+        "n": 44745,
+        "mae": 0.11116001733131341,
+        "target_std": 0.4355970766995596,
+        "mae_over_target_std": 0.2551899984580998
+      }
+    },
+    "macro_weighted_mp_to_jarvis": {
+      "weighted_mae": 0.09756449917446954,
+      "macro_mae": 0.11337115156552817,
+      "subgroup": {
+        "correlated_electron": {
+          "n": 20790,
+          "mae": 0.16020459933118997,
+          "target_std": 0.3213679666139853,
+          "mae_over_target_std": 0.4985083019292383
+        },
+        "non_correlated": {
+          "n": 41973,
+          "mae": 0.06653770379986637,
+          "target_std": 0.1574495377612389,
+          "mae_over_target_std": 0.42259700946703377
+        }
+      }
+    },
+    "macro_weighted_jarvis_to_mp": {
+      "weighted_mae": 0.1426157985117937,
+      "macro_mae": 0.15057024957117987,
+      "subgroup": {
+        "correlated_electron": {
+          "n": 29716,
+          "mae": 0.18998048181104635,
+          "target_std": 0.42581225836728287,
+          "mae_over_target_std": 0.4461601987211447
+        },
+        "non_correlated": {
+          "n": 44745,
+          "mae": 0.11116001733131341,
+          "target_std": 0.4355970766995596,
+          "mae_over_target_std": 0.2551899984580998
+        }
+      }
+    },
+    "degradation_ratio_mp_to_jarvis": 1.1659234210272207,
+    "degradation_ratio_jarvis_to_mp": 1.98593906236094,
+    "fit_time_seconds_total_4_fits": 40.06556677818298,
+    "capped": false
+  },
+  "GaussianProcess": {
+    "mp_internal": {
+      "n": 14893,
+      "mae": 0.1690745597879447,
+      "r2": 0.3620663634950926,
+      "rmse": 0.3374196625934509
+    },
+    "jarvis_internal": {
+      "n": 12553,
+      "mae": 0.1087935361108182,
+      "r2": 0.21866713285908523,
+      "rmse": 0.20945937381435292
+    },
+    "mp_to_jarvis": {
+      "n": 62763,
+      "mae": 0.15749136221483273,
+      "r2": -0.25984062307262934,
+      "rmse": 0.2649371192202931
+    },
+    "jarvis_to_mp": {
+      "n": 74461,
+      "mae": 0.17684056520877234,
+      "r2": 0.11200369031224289,
+      "rmse": 0.418776960807872
+    },
+    "subgroup_mp_to_jarvis": {
+      "correlated_electron": {
+        "n": 20790,
+        "mae": 0.21558784494269825,
+        "target_std": 0.3213679666139853,
+        "mae_over_target_std": 0.6708442263682552
+      },
+      "non_correlated": {
+        "n": 41973,
+        "mae": 0.12871510424155652,
+        "target_std": 0.1574495377612389,
+        "mae_over_target_std": 0.8175006803560382
+      }
+    },
+    "subgroup_jarvis_to_mp": {
+      "correlated_electron": {
+        "n": 29716,
+        "mae": 0.23645512041231417,
+        "target_std": 0.42581225836728287,
+        "mae_over_target_std": 0.5553036949170229
+      },
+      "non_correlated": {
+        "n": 44745,
+        "mae": 0.1372494126234902,
+        "target_std": 0.4355970766995596,
+        "mae_over_target_std": 0.31508341071387397
+      }
+    },
+    "macro_weighted_mp_to_jarvis": {
+      "weighted_mae": 0.15749136221483273,
+      "macro_mae": 0.17215147459212737,
+      "subgroup": {
+        "correlated_electron": {
+          "n": 20790,
+          "mae": 0.21558784494269825,
+          "target_std": 0.3213679666139853,
+          "mae_over_target_std": 0.6708442263682552
+        },
+        "non_correlated": {
+          "n": 41973,
+          "mae": 0.12871510424155652,
+          "target_std": 0.1574495377612389,
+          "mae_over_target_std": 0.8175006803560382
+        }
+      }
+    },
+    "macro_weighted_jarvis_to_mp": {
+      "weighted_mae": 0.17684056520877234,
+      "macro_mae": 0.18685226651790218,
+      "subgroup": {
+        "correlated_electron": {
+          "n": 29716,
+          "mae": 0.23645512041231417,
+          "target_std": 0.42581225836728287,
+          "mae_over_target_std": 0.5553036949170229
+        },
+        "non_correlated": {
+          "n": 44745,
+          "mae": 0.1372494126234902,
+          "target_std": 0.4355970766995596,
+          "mae_over_target_std": 0.31508341071387397
+        }
+      }
+    },
+    "degradation_ratio_mp_to_jarvis": 0.9314905945185382,
+    "degradation_ratio_jarvis_to_mp": 1.6254694123430342,
+    "fit_time_seconds_total_4_fits": 10.436192274093628,
+    "capped": true
+  },
+  "SVR": {
+    "mp_internal": {
+      "n": 14893,
+      "mae": 0.17204591075714917,
+      "r2": 0.38144487437702634,
+      "rmse": 0.3322552414709221
+    },
+    "jarvis_internal": {
+      "n": 12553,
+      "mae": 0.12775689007303787,
+      "r2": 0.13625364165472387,
+      "rmse": 0.22022918357156107
+    },
+    "mp_to_jarvis": {
+      "n": 62763,
+      "mae": 0.1767320815085475,
+      "r2": -0.601920761364386,
+      "rmse": 0.2987483537442527
+    },
+    "jarvis_to_mp": {
+      "n": 74461,
+      "mae": 0.18835666714191493,
+      "r2": 0.09927233617890086,
+      "rmse": 0.4217683153344728
+    },
+    "subgroup_mp_to_jarvis": {
+      "correlated_electron": {
+        "n": 20790,
+        "mae": 0.2282293317464228,
+        "target_std": 0.3213679666139853,
+        "mae_over_target_std": 0.710180713252491
+      },
+      "non_correlated": {
+        "n": 41973,
+        "mae": 0.15122454493871865,
+        "target_std": 0.1574495377612389,
+        "mae_over_target_std": 0.960463568766013
+      }
+    },
+    "subgroup_jarvis_to_mp": {
+      "correlated_electron": {
+        "n": 29716,
+        "mae": 0.2375068306531484,
+        "target_std": 0.42581225836728287,
+        "mae_over_target_std": 0.5577735868005184
+      },
+      "non_correlated": {
+        "n": 44745,
+        "mae": 0.15571511481428468,
+        "target_std": 0.4355970766995596,
+        "mae_over_target_std": 0.35747511437429746
+      }
+    },
+    "macro_weighted_mp_to_jarvis": {
+      "weighted_mae": 0.1767320815085475,
+      "macro_mae": 0.1897269383425707,
+      "subgroup": {
+        "correlated_electron": {
+          "n": 20790,
+          "mae": 0.2282293317464228,
+          "target_std": 0.3213679666139853,
+          "mae_over_target_std": 0.710180713252491
+        },
+        "non_correlated": {
+          "n": 41973,
+          "mae": 0.15122454493871865,
+          "target_std": 0.1574495377612389,
+          "mae_over_target_std": 0.960463568766013
+        }
+      }
+    },
+    "macro_weighted_jarvis_to_mp": {
+      "weighted_mae": 0.18835666714191493,
+      "macro_mae": 0.19661097273371653,
+      "subgroup": {
+        "correlated_electron": {
+          "n": 29716,
+          "mae": 0.2375068306531484,
+          "target_std": 0.42581225836728287,
+          "mae_over_target_std": 0.5577735868005184
+        },
+        "non_correlated": {
+          "n": 44745,
+          "mae": 0.15571511481428468,
+          "target_std": 0.4355970766995596,
+          "mae_over_target_std": 0.35747511437429746
+        }
+      }
+    },
+    "degradation_ratio_mp_to_jarvis": 1.0272379083628036,
+    "degradation_ratio_jarvis_to_mp": 1.4743366642240001,
+    "fit_time_seconds_total_4_fits": 1.162074089050293,
+    "capped": true
+  },
+  "kNN": {
+    "mp_internal": {
+      "n": 14893,
+      "mae": 0.14269621016189157,
+      "r2": 0.44209160445944407,
+      "rmse": 0.3155470208534147
+    },
+    "jarvis_internal": {
+      "n": 12553,
+      "mae": 0.08825474258339397,
+      "r2": 0.33269566946186624,
+      "rmse": 0.19357252973284272
+    },
+    "mp_to_jarvis": {
+      "n": 62763,
+      "mae": 0.1270993441011189,
+      "r2": -0.8854081703345429,
+      "rmse": 0.32410646805524074
+    },
+    "jarvis_to_mp": {
+      "n": 74461,
+      "mae": 0.1380054659713069,
+      "r2": 0.15678417012776324,
+      "rmse": 0.40808118892112233
+    },
+    "subgroup_mp_to_jarvis": {
+      "correlated_electron": {
+        "n": 20790,
+        "mae": 0.17033846750191595,
+        "target_std": 0.3213679666139853,
+        "mae_over_target_std": 0.5300418373886028
+      },
+      "non_correlated": {
+        "n": 41973,
+        "mae": 0.10568220985999792,
+        "target_std": 0.1574495377612389,
+        "mae_over_target_std": 0.6712132113100104
+      }
+    },
+    "subgroup_jarvis_to_mp": {
+      "correlated_electron": {
+        "n": 29716,
+        "mae": 0.19800688582146486,
+        "target_std": 0.42581225836728287,
+        "mae_over_target_std": 0.46500982987360295
+      },
+      "non_correlated": {
+        "n": 44745,
+        "mae": 0.09815738926402583,
+        "target_std": 0.4355970766995596,
+        "mae_over_target_std": 0.22533987144208276
+      }
+    },
+    "macro_weighted_mp_to_jarvis": {
+      "weighted_mae": 0.1270993441011189,
+      "macro_mae": 0.13801033868095694,
+      "subgroup": {
+        "correlated_electron": {
+          "n": 20790,
+          "mae": 0.17033846750191595,
+          "target_std": 0.3213679666139853,
+          "mae_over_target_std": 0.5300418373886028
+        },
+        "non_correlated": {
+          "n": 41973,
+          "mae": 0.10568220985999792,
+          "target_std": 0.1574495377612389,
+          "mae_over_target_std": 0.6712132113100104
+        }
+      }
+    },
+    "macro_weighted_jarvis_to_mp": {
+      "weighted_mae": 0.1380054659713069,
+      "macro_mae": 0.14808213754274535,
+      "subgroup": {
+        "correlated_electron": {
+          "n": 29716,
+          "mae": 0.19800688582146486,
+          "target_std": 0.42581225836728287,
+          "mae_over_target_std": 0.46500982987360295
+        },
+        "non_correlated": {
+          "n": 44745,
+          "mae": 0.09815738926402583,
+          "target_std": 0.4355970766995596,
+          "mae_over_target_std": 0.22533987144208276
+        }
+      }
+    },
+    "degradation_ratio_mp_to_jarvis": 0.8906988066250832,
+    "degradation_ratio_jarvis_to_mp": 1.563717279452742,
+    "fit_time_seconds_total_4_fits": 0.06753110885620117,
+    "capped": false
+  },
+  "Ridge": {
+    "mp_internal": {
+      "n": 14893,
+      "mae": 0.20117805851219295,
+      "r2": 0.2954371579977454,
+      "rmse": 0.354603079971897
+    },
+    "jarvis_internal": {
+      "n": 12553,
+      "mae": 0.11811447533175434,
+      "r2": 0.22189793202978758,
+      "rmse": 0.20902586960145916
+    },
+    "mp_to_jarvis": {
+      "n": 62763,
+      "mae": 0.1926074397572322,
+      "r2": -0.3994944179411446,
+      "rmse": 0.2792354746104296
+    },
+    "jarvis_to_mp": {
+      "n": 74461,
+      "mae": 0.18293579312096464,
+      "r2": 0.11655460762491943,
+      "rmse": 0.41770248145802036
+    },
+    "subgroup_mp_to_jarvis": {
+      "correlated_electron": {
+        "n": 20790,
+        "mae": 0.24299831745378853,
+        "target_std": 0.3213679666139853,
+        "mae_over_target_std": 0.7561373338297549
+      },
+      "non_correlated": {
+        "n": 41973,
+        "mae": 0.16764790988537637,
+        "target_std": 0.1574495377612389,
+        "mae_over_target_std": 1.0647723217809795
+      }
+    },
+    "subgroup_jarvis_to_mp": {
+      "correlated_electron": {
+        "n": 29716,
+        "mae": 0.2449272831103113,
+        "target_std": 0.42581225836728287,
+        "mae_over_target_std": 0.5752001693174604
+      },
+      "non_correlated": {
+        "n": 44745,
+        "mae": 0.14176607322995055,
+        "target_std": 0.4355970766995596,
+        "mae_over_target_std": 0.3254523063012417
+      }
+    },
+    "macro_weighted_mp_to_jarvis": {
+      "weighted_mae": 0.1926074397572322,
+      "macro_mae": 0.20532311366958245,
+      "subgroup": {
+        "correlated_electron": {
+          "n": 20790,
+          "mae": 0.24299831745378853,
+          "target_std": 0.3213679666139853,
+          "mae_over_target_std": 0.7561373338297549
+        },
+        "non_correlated": {
+          "n": 41973,
+          "mae": 0.16764790988537637,
+          "target_std": 0.1574495377612389,
+          "mae_over_target_std": 1.0647723217809795
+        }
+      }
+    },
+    "macro_weighted_jarvis_to_mp": {
+      "weighted_mae": 0.18293579312096464,
+      "macro_mae": 0.19334667817013093,
+      "subgroup": {
+        "correlated_electron": {
+          "n": 29716,
+          "mae": 0.2449272831103113,
+          "target_std": 0.42581225836728287,
+          "mae_over_target_std": 0.5752001693174604
+        },
+        "non_correlated": {
+          "n": 44745,
+          "mae": 0.14176607322995055,
+          "target_std": 0.4355970766995596,
+          "mae_over_target_std": 0.3254523063012417
+        }
+      }
+    },
+    "degradation_ratio_mp_to_jarvis": 0.9573978453796377,
+    "degradation_ratio_jarvis_to_mp": 1.548800793528001,
+    "fit_time_seconds_total_4_fits": 0.3378875255584717,
+    "capped": false
+  },
+  "Lasso": {
+    "mp_internal": {
+      "n": 14893,
+      "mae": 0.2018217296338168,
+      "r2": 0.281575847574951,
+      "rmse": 0.35807425580518776
+    },
+    "jarvis_internal": {
+      "n": 12553,
+      "mae": 0.11774084491642708,
+      "r2": 0.17440620366720305,
+      "rmse": 0.21531037858148572
+    },
+    "mp_to_jarvis": {
+      "n": 62763,
+      "mae": 0.1869315872252606,
+      "r2": -0.3786790996921592,
+      "rmse": 0.27715109686712275
+    },
+    "jarvis_to_mp": {
+      "n": 74461,
+      "mae": 0.18711532087305058,
+      "r2": 0.08984779925235076,
+      "rmse": 0.42396910669942767
+    },
+    "subgroup_mp_to_jarvis": {
+      "correlated_electron": {
+        "n": 20790,
+        "mae": 0.24479111288136313,
+        "target_std": 0.3213679666139853,
+        "mae_over_target_std": 0.7617159714471377
+      },
+      "non_correlated": {
+        "n": 41973,
+        "mae": 0.158272698454137,
+        "target_std": 0.1574495377612389,
+        "mae_over_target_std": 1.0052280921532228
+      }
+    },
+    "subgroup_jarvis_to_mp": {
+      "correlated_electron": {
+        "n": 29716,
+        "mae": 0.2565992130986336,
+        "target_std": 0.42581225836728287,
+        "mae_over_target_std": 0.6026111462420719
+      },
+      "non_correlated": {
+        "n": 44745,
+        "mae": 0.14096975508077378,
+        "target_std": 0.4355970766995596,
+        "mae_over_target_std": 0.32362419910821294
+      }
+    },
+    "macro_weighted_mp_to_jarvis": {
+      "weighted_mae": 0.1869315872252606,
+      "macro_mae": 0.20153190566775006,
+      "subgroup": {
+        "correlated_electron": {
+          "n": 20790,
+          "mae": 0.24479111288136313,
+          "target_std": 0.3213679666139853,
+          "mae_over_target_std": 0.7617159714471377
+        },
+        "non_correlated": {
+          "n": 41973,
+          "mae": 0.158272698454137,
+          "target_std": 0.1574495377612389,
+          "mae_over_target_std": 1.0052280921532228
+        }
+      }
+    },
+    "macro_weighted_jarvis_to_mp": {
+      "weighted_mae": 0.18711532087305058,
+      "macro_mae": 0.19878448408970367,
+      "subgroup": {
+        "correlated_electron": {
+          "n": 29716,
+          "mae": 0.2565992130986336,
+          "target_std": 0.42581225836728287,
+          "mae_over_target_std": 0.6026111462420719
+        },
+        "non_correlated": {
+          "n": 44745,
+          "mae": 0.14096975508077378,
+          "target_std": 0.4355970766995596,
+          "mae_over_target_std": 0.32362419910821294
+        }
+      }
+    },
+    "degradation_ratio_mp_to_jarvis": 0.9262213120679684,
+    "degradation_ratio_jarvis_to_mp": 1.5892133354900397,
+    "fit_time_seconds_total_4_fits": 1.38277006149292,
+    "capped": false
+  },
+  "BayesianRidge": {
+    "mp_internal": {
+      "n": 14893,
+      "mae": 0.20155330687095327,
+      "r2": 0.29392049900152306,
+      "rmse": 0.3549845383767605
+    },
+    "jarvis_internal": {
+      "n": 12553,
+      "mae": 0.11848941328216764,
+      "r2": 0.22356981270891474,
+      "rmse": 0.20880118555891974
+    },
+    "mp_to_jarvis": {
+      "n": 62763,
+      "mae": 0.19265925645401138,
+      "r2": -0.40265158415383295,
+      "rmse": 0.2795502654916586
+    },
+    "jarvis_to_mp": {
+      "n": 74461,
+      "mae": 0.18289260175076816,
+      "r2": 0.11703975276883227,
+      "rmse": 0.417587774787556
+    },
+    "subgroup_mp_to_jarvis": {
+      "correlated_electron": {
+        "n": 20790,
+        "mae": 0.2430381037886641,
+        "target_std": 0.3213679666139853,
+        "mae_over_target_std": 0.7562611368811131
+      },
+      "non_correlated": {
+        "n": 41973,
+        "mae": 0.16770568544199335,
+        "target_std": 0.1574495377612389,
+        "mae_over_target_std": 1.0651392682797658
+      }
+    },
+    "subgroup_jarvis_to_mp": {
+      "correlated_electron": {
+        "n": 29716,
+        "mae": 0.2444025439397326,
+        "target_std": 0.42581225836728287,
+        "mae_over_target_std": 0.5739678441312605
+      },
+      "non_correlated": {
+        "n": 44745,
+        "mae": 0.14204268685329874,
+        "target_std": 0.4355970766995596,
+        "mae_over_target_std": 0.3260873280636558
+      }
+    },
+    "macro_weighted_mp_to_jarvis": {
+      "weighted_mae": 0.19265925645401138,
+      "macro_mae": 0.20537189461532873,
+      "subgroup": {
+        "correlated_electron": {
+          "n": 20790,
+          "mae": 0.2430381037886641,
+          "target_std": 0.3213679666139853,
+          "mae_over_target_std": 0.7562611368811131
+        },
+        "non_correlated": {
+          "n": 41973,
+          "mae": 0.16770568544199335,
+          "target_std": 0.1574495377612389,
+          "mae_over_target_std": 1.0651392682797658
+        }
+      }
+    },
+    "macro_weighted_jarvis_to_mp": {
+      "weighted_mae": 0.18289260175076816,
+      "macro_mae": 0.19322261539651567,
+      "subgroup": {
+        "correlated_electron": {
+          "n": 29716,
+          "mae": 0.2444025439397326,
+          "target_std": 0.42581225836728287,
+          "mae_over_target_std": 0.5739678441312605
+        },
+        "non_correlated": {
+          "n": 44745,
+          "mae": 0.14204268685329874,
+          "target_std": 0.4355970766995596,
+          "mae_over_target_std": 0.3260873280636558
+        }
+      }
+    },
+    "degradation_ratio_mp_to_jarvis": 0.9558724659246777,
+    "degradation_ratio_jarvis_to_mp": 1.543535381639813,
+    "fit_time_seconds_total_4_fits": 1.0407872200012207,
+    "capped": false
+  },
+  "ElasticNet": {
+    "mp_internal": {
+      "n": 14893,
+      "mae": 0.2023058059053889,
+      "r2": 0.28420707248609833,
+      "rmse": 0.35741793171102404
+    },
+    "jarvis_internal": {
+      "n": 12553,
+      "mae": 0.11796389871437488,
+      "r2": 0.1836389767281884,
+      "rmse": 0.2141030651500204
+    },
+    "mp_to_jarvis": {
+      "n": 62763,
+      "mae": 0.18945637168027554,
+      "r2": -0.3969763019077277,
+      "rmse": 0.2789841467396152
+    },
+    "jarvis_to_mp": {
+      "n": 74461,
+      "mae": 0.18643052720688083,
+      "r2": 0.0981224740391129,
+      "rmse": 0.4220374425950006
+    },
+    "subgroup_mp_to_jarvis": {
+      "correlated_electron": {
+        "n": 20790,
+        "mae": 0.24427524616362664,
+        "target_std": 0.3213679666139853,
+        "mae_over_target_std": 0.7601107501079613
+      },
+      "non_correlated": {
+        "n": 41973,
+        "mae": 0.1623035734407199,
+        "target_std": 0.1574495377612389,
+        "mae_over_target_std": 1.0308291516666235
+      }
+    },
+    "subgroup_jarvis_to_mp": {
+      "correlated_electron": {
+        "n": 29716,
+        "mae": 0.2537703092136098,
+        "target_std": 0.42581225836728287,
+        "mae_over_target_std": 0.5959675989288244
+      },
+      "non_correlated": {
+        "n": 44745,
+        "mae": 0.14170890552597887,
+        "target_std": 0.4355970766995596,
+        "mae_over_target_std": 0.32532106643066033
+      }
+    },
+    "macro_weighted_mp_to_jarvis": {
+      "weighted_mae": 0.18945637168027554,
+      "macro_mae": 0.20328940980217328,
+      "subgroup": {
+        "correlated_electron": {
+          "n": 20790,
+          "mae": 0.24427524616362664,
+          "target_std": 0.3213679666139853,
+          "mae_over_target_std": 0.7601107501079613
+        },
+        "non_correlated": {
+          "n": 41973,
+          "mae": 0.1623035734407199,
+          "target_std": 0.1574495377612389,
+          "mae_over_target_std": 1.0308291516666235
+        }
+      }
+    },
+    "macro_weighted_jarvis_to_mp": {
+      "weighted_mae": 0.18643052720688083,
+      "macro_mae": 0.19773960736979435,
+      "subgroup": {
+        "correlated_electron": {
+          "n": 29716,
+          "mae": 0.2537703092136098,
+          "target_std": 0.42581225836728287,
+          "mae_over_target_std": 0.5959675989288244
+        },
+        "non_correlated": {
+          "n": 44745,
+          "mae": 0.14170890552597887,
+          "target_std": 0.4355970766995596,
+          "mae_over_target_std": 0.32532106643066033
+        }
+      }
+    },
+    "degradation_ratio_mp_to_jarvis": 0.9364850940999558,
+    "degradation_ratio_jarvis_to_mp": 1.580403235555004,
+    "fit_time_seconds_total_4_fits": 3.128753900527954,
+    "capped": false
+  },
+  "NaiveBaseline_TrainMean": {
+    "mp_internal": {
+      "n": 14893,
+      "mae": 0.25878289341943816,
+      "r2": -0.0002668949817803412,
+      "rmse": 0.4225134938676537
+    },
+    "jarvis_internal": {
+      "n": 12553,
+      "mae": 0.1354801872972244,
+      "r2": -4.5656071812505417e-05,
+      "rmse": 0.2369690720972554
+    },
+    "mp_to_jarvis": {
+      "n": 62763,
+      "mae": 0.20556647453182128,
+      "r2": -0.19289797103869977,
+      "rmse": 0.25780222170782835
+    },
+    "jarvis_to_mp": {
+      "n": 74461,
+      "mae": 0.21481047850220758,
+      "r2": -0.05441808699487494,
+      "rmse": 0.4563348362996829
+    }
+  }
+}

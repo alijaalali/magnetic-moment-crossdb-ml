@@ -1,0 +1,12 @@
+{
+  "bias_sq": 0.05371828626943063,
+  "variance": 0.0007175943482794506,
+  "bias_sq_subgroup": {
+    "correlated_electron": 0.08105758366353581,
+    "non_correlated": 0.040176628708059096
+  },
+  "variance_subgroup": {
+    "correlated_electron": 0.0008153376558645764,
+    "non_correlated": 0.0006691802877001554
+  }
+}

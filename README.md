@@ -20,7 +20,10 @@ Code and data for the magnetic-moment cross-database transfer study. Composition
 12. `nemad_ordering_validation.py`: JARVIS moments vs. NEMAD FM/AFM/NM ordering labels.
 13. `mp_jarvis_nemad_direct_comparison.py`: MP and JARVIS compared on the compounds present in all three databases.
 14. `selective_prediction.py`: bootstrap-ensemble uncertainty and abstention, MP to JARVIS.
-15. `make_figures.py`, `make_graphical_abstract.py`: figures.
+15. `20_extended_analysis_suite.py`: full 15-model panel retrain with per-compound predictions, SHAP/permutation/partial-dependence attribution, Sobol global sensitivity, a $k$-NN applicability-domain check, a Maximum Mean Discrepancy covariate-shift diagnostic, a bias-variance decomposition, a confound-controlled regression, a training-set-size learning curve, PCA/$t$-SNE/UMAP representation embeddings, a near-duplicate composition-distance check, and a leave-one-element-out robustness check.
+16. `21_build_extended_figures.py`: builds the figures and all-model parity grids from step 15's output.
+17. `make_figures.py`: the main figure set.
+18. `22_graphical_abstract_version1.py`, `22b_graphical_abstract_version2.py`: the two graphical-abstract layouts.
 
 ## Data files (`data/`)
 
@@ -36,6 +39,18 @@ Code and data for the magnetic-moment cross-database transfer study. Composition
 - `nemad_overlap_check.json`, `jarvis_ordering_validation.json`, `mp_ordering_validation.json`, `mp_vs_jarvis_vs_nemad_direct.json`: NEMAD validation results.
 - `hubbard_u_vs_magnetic_init_metadata.json`: comparison of MP and JARVIS calculation settings (Hubbard-U and magnetic initialization) from package source code.
 - `selective_prediction_results.json`: selective-prediction results.
+- `panel_full15_retrained.json`, `all_model_predictions_mp_to_jarvis.csv`, `all_model_predictions_jarvis_to_mp.csv`: the full 15-model panel refit, with per-compound predictions for every model and both transfer directions.
+- `attribution_results.json`: SHAP, permutation-importance, and partial-dependence results, primary GBM.
+- `sobol_sensitivity.json`: Sobol first- and total-order sensitivity indices.
+- `knn_applicability_domain.json`: $k$-NN applicability-domain distances and per-decile error/subgroup statistics.
+- `mmd_covariate_shift.json`: Maximum Mean Discrepancy, overall and by subgroup.
+- `bias_variance_decomposition.json`: 20-member bootstrap bias-variance decomposition, overall and by subgroup.
+- `confound_regression.json`: confound-controlled regression of signed error on the correlated-electron flag and true moment magnitude.
+- `learning_curve.json`: training-set-size learning curve, MP-internal and MP-to-JARVIS.
+- `representation_embeddings.npz`: PCA, $t$-SNE, and UMAP embeddings of a pooled feature subsample.
+- `near_duplicate_check.json`: composition-distance check for formula-novel JARVIS compounds.
+- `leave_one_element_out.json`: leave-one-element-out robustness of the correlated-electron subgroup effect.
+- `featurized_mp.parquet`, `featurized_jarvis.parquet`: the 132-descriptor Magpie feature tables for both databases, used by `20_extended_analysis_suite.py`.
 
 ## Raw input files
 
@@ -53,4 +68,4 @@ Python 3.11 and the package versions in `requirements.txt` (PyTorch is needed fo
 
 ## License
 
-MIT (see `LICENSE`). The underlying databases keep their own terms of use.
+The underlying databases keep their own terms of use (Materials Project: CC BY 4.0; JARVIS-DFT: openly distributed by NIST).

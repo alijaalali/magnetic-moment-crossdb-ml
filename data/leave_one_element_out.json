@@ -1,0 +1,38 @@
+{
+  "Co": {
+    "excess_mae": 0.10533691771270778,
+    "n_correlated_after_removal": 18466
+  },
+  "Cr": {
+    "excess_mae": 0.09617614150290796,
+    "n_correlated_after_removal": 19484
+  },
+  "Cu": {
+    "excess_mae": 0.13530944250610852,
+    "n_correlated_after_removal": 17409
+  },
+  "Fe": {
+    "excess_mae": 0.08816021862251223,
+    "n_correlated_after_removal": 18783
+  },
+  "Mn": {
+    "excess_mae": 0.08265620522766755,
+    "n_correlated_after_removal": 18874
+  },
+  "Mo": {
+    "excess_mae": 0.11378157380467824,
+    "n_correlated_after_removal": 19384
+  },
+  "Ni": {
+    "excess_mae": 0.12026455421262928,
+    "n_correlated_after_removal": 17836
+  },
+  "V": {
+    "excess_mae": 0.10835791398249606,
+    "n_correlated_after_removal": 18962
+  },
+  "W": {
+    "excess_mae": 0.1132163892357447,
+    "n_correlated_after_removal": 19919
+  }
+}
