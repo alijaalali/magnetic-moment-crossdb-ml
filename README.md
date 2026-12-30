@@ -45,7 +45,7 @@ The NEMAD tables are not redistributed here because their redistribution terms w
 
 ## Batch systems
 
-`run_all.sh` is scheduler-independent. `example_hpc_job.sh` is a placeholder template for submitting it to a PBS cluster; replace every `<PLACEHOLDER>` with your own values.
+`run_all.sh` is scheduler-independent. `example_hpc_job.sh` is a placeholder template for submitting it to a cluster job scheduler; replace every `<PLACEHOLDER>` with your own values.
 
 ## Requirements
 

@@ -144,8 +144,8 @@ direct["verdict"] = (
     f"three-way overlap regardless of subgroup (n={direct['head_to_head_AFM_spurious_rate']['all_compounds']['n']}), "
     f"MP is "
     f"{'also lower (consistent, broader support)' if mp_better_all else 'not lower there (the effect may be specific to the correlated-electron subgroup, or may not hold directly)'}. "
-    f"This is the direct, same-compound-set test of the manuscript's indirect "
-    f"argument."
+    f"This is the direct, same-compound-set test of the indirect "
+    f"argument above."
 )
 print("\n" + direct["verdict"])
 
