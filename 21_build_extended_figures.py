@@ -302,13 +302,14 @@ def fig_representation():
 
 
 # ---------- SI: full all-model parity grid, black datapoints ----------
-def fig_parity_grid(csv_name, title, outname):
+def fig_parity_grid(csv_name, title, outname, model_cols=None):
     df = pd.read_csv(PROJ / "data" / csv_name)
-    model_cols = [c for c in df.columns if c.startswith("pred_")]
+    if model_cols is None:
+        model_cols = [c for c in df.columns if c.startswith("pred_")]
     n = len(model_cols)
     ncols = 4
     nrows = int(np.ceil(n / ncols))
-    fig, axes = plt.subplots(nrows, ncols, figsize=(W_FULL, 2.2 * nrows), constrained_layout=True)
+    fig, axes = plt.subplots(nrows, ncols, figsize=(W_FULL, 1.95 * nrows), constrained_layout=True)
     axes = np.atleast_2d(axes)
     true = df["true"].to_numpy()
     true_lim = float(true.max()) + 0.1
@@ -360,10 +361,30 @@ if __name__ == "__main__":
     mp2jv_csv = _latest("all_model_predictions_mp_to_jarvis")
     jv2mp_csv = _latest("all_model_predictions_jarvis_to_mp")
     n_models_csv = len([c for c in pd.read_csv(PROJ / "data" / mp2jv_csv, nrows=0).columns if c.startswith("pred_")])
+    panel_path = PROJ / "data" / "panel_full26_retrained.json"
+    if not panel_path.exists():
+        panel_path = PROJ / "data" / "panel_full23_retrained.json"
+    if not panel_path.exists():
+        panel_path = PROJ / "data" / "panel_full15_retrained.json"
+    with open(panel_path) as f:
+        panel_order = json.load(f)
+    panel_order.pop("NaiveBaseline_TrainMean", None)
+    sorted_models = sorted(panel_order, key=lambda k: -panel_order[k]["mp_internal"]["r2"])
+    mp2jv_cols_all = [c for c in pd.read_csv(PROJ / "data" / mp2jv_csv, nrows=0).columns if c.startswith("pred_")]
+    sorted_cols = [f"pred_{m}" for m in sorted_models if f"pred_{m}" in mp2jv_cols_all]
+    half = int(np.ceil(len(sorted_cols) / 2))
+    first_half, second_half = sorted_cols[:half], sorted_cols[half:]
+
     fig_parity_grid(mp2jv_csv,
-                     f"Predicted vs. true magnetic moment, MP$\\to$JARVIS zero-shot, all {n_models_csv} models",
-                     "fig_si_parity_grid_mp2jv")
+                     f"Predicted vs. true magnetic moment, MP$\\to$JARVIS zero-shot, models 1-{half} of {n_models_csv} (best-fitting first)",
+                     "fig_si_parity_grid_mp2jv_a", model_cols=first_half)
+    fig_parity_grid(mp2jv_csv,
+                     f"Predicted vs. true magnetic moment, MP$\\to$JARVIS zero-shot, models {half+1}-{n_models_csv} of {n_models_csv} (best-fitting first)",
+                     "fig_si_parity_grid_mp2jv_b", model_cols=second_half)
     fig_parity_grid(jv2mp_csv,
-                     f"Predicted vs. true magnetic moment, JARVIS$\\to$MP zero-shot, all {n_models_csv} models",
-                     "fig_si_parity_grid_jv2mp")
+                     f"Predicted vs. true magnetic moment, JARVIS$\\to$MP zero-shot, models 1-{half} of {n_models_csv} (best-fitting first)",
+                     "fig_si_parity_grid_jv2mp_a", model_cols=first_half)
+    fig_parity_grid(jv2mp_csv,
+                     f"Predicted vs. true magnetic moment, JARVIS$\\to$MP zero-shot, models {half+1}-{n_models_csv} of {n_models_csv} (best-fitting first)",
+                     "fig_si_parity_grid_jv2mp_b", model_cols=second_half)
     print("ALL EXTENDED FIGURES DONE")

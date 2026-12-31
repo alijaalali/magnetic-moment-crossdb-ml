@@ -360,7 +360,7 @@ def fig8():
     noncorr = [r[3] for r in rows]
     well_fitting = sum(1 for r in mp_r2s if r > 0.8)
 
-    fig, ax = plt.subplots(figsize=(W_FULL, 0.34 * n_models + 1.0), constrained_layout=True)
+    fig, ax = plt.subplots(figsize=(W_FULL, 0.235 * n_models + 0.9), constrained_layout=True)
     y = np.arange(n_models)
     h = 0.38
     ax.barh(y + h / 2, corr, h, label="Correlated-electron", color=BLUE, alpha=0.85)
@@ -377,8 +377,8 @@ def fig8():
     ax.set_yticklabels(names, fontsize=8.0)
     ax.invert_yaxis()
     ax.set_xlabel("MAE/$\\sigma_{\\mathrm{target}}$, MP$\\to$JARVIS")
-    ax.set_title(f"Correlated-electron effect across {n_models} independent regressors,\nsorted by in-distribution fit quality", fontsize=8.5)
-    ax.legend(frameon=False, fontsize=8, loc="upper center", bbox_to_anchor=(0.5, 1.08), ncol=2)
+    ax.set_title(f"Correlated-electron effect across {n_models} independent regressors,\nsorted by in-distribution fit quality", fontsize=8.5, pad=38)
+    ax.legend(frameon=False, fontsize=8, loc="upper center", bbox_to_anchor=(0.5, 1.22), ncol=2)
     save(fig, "fig8_multimodel_panel")
 
 
