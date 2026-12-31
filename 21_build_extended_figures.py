@@ -151,7 +151,8 @@ MODEL_CATEGORY = {
     "GaussianProcess": "Kernel", "SVR": "Kernel", "kNN": "Kernel", "KernelRidge": "Kernel",
     "Ridge": "Linear", "Lasso": "Linear", "BayesianRidge": "Linear", "ElasticNet": "Linear",
     "PLS": "Linear", "Huber": "Linear", "SGD": "Linear", "PassiveAggressive": "Linear", "OMP": "Linear",
-    "MLP": "Neural network",
+    "MLP": "Neural network", "MLP_Deep": "Neural network", "DeepEnsemble_MLP5": "Neural network",
+    "ResidualMLP": "Neural network",
 }
 CATEGORY_COLORS = {
     "Linear": "#8da0cb", "Kernel": "#66c2a5", "Tree/Ensemble": "#fc8d62",
@@ -164,7 +165,9 @@ CATEGORY_MARKERS = {
 
 
 def fig_pareto():
-    panel_path = PROJ / "data" / "panel_full23_retrained.json"
+    panel_path = PROJ / "data" / "panel_full26_retrained.json"
+    if not panel_path.exists():
+        panel_path = PROJ / "data" / "panel_full23_retrained.json"
     if not panel_path.exists():
         panel_path = PROJ / "data" / "panel_full15_retrained.json"
     with open(panel_path) as f:
@@ -308,18 +311,24 @@ def fig_parity_grid(csv_name, title, outname):
     fig, axes = plt.subplots(nrows, ncols, figsize=(W_FULL, 2.2 * nrows), constrained_layout=True)
     axes = np.atleast_2d(axes)
     true = df["true"].to_numpy()
-    lims = [float(min(true.min(), df[model_cols].min().min())) - 0.1,
-            float(max(true.max(), df[model_cols].max().max())) + 0.1]
+    true_lim = float(true.max()) + 0.1
     for idx, col in enumerate(model_cols):
         r, c = divmod(idx, ncols)
         ax = axes[r, c]
         pred = df[col].to_numpy()
+        from sklearn.metrics import r2_score, mean_absolute_error
+        r2 = r2_score(true, pred); mae = mean_absolute_error(true, pred)
+        # Per-panel axis range: the true-value range padded a little, extended to
+        # cover the 99.5th percentile of this model's own predictions, but never
+        # pulled out to a single diverged model's extreme outlier predictions
+        # (reported in R2/MAE above, not usable as a shared plotting scale).
+        pred_p995 = float(np.percentile(pred, 99.5))
+        panel_lim = max(true_lim, min(pred_p995, true_lim * 3) + 0.1)
+        lims = [-0.1, panel_lim]
         ax.scatter(true, pred, s=1.5, alpha=0.12, color="black", rasterized=True)
         ax.plot(lims, lims, "--", color=GRAY, lw=0.8)
         ax.set_xlim(lims); ax.set_ylim(lims); ax.set_aspect("equal")
         name = col.replace("pred_", "")
-        from sklearn.metrics import r2_score, mean_absolute_error
-        r2 = r2_score(true, pred); mae = mean_absolute_error(true, pred)
         ax.set_title(f"{name}\n$R^2$={r2:.2f}, MAE={mae:.3f}", fontsize=8.0)
         ax.tick_params(labelsize=8.0)
     for idx in range(n, nrows * ncols):
@@ -341,10 +350,20 @@ if __name__ == "__main__":
     fig_bv()
     fig_learning_curve()
     fig_representation()
-    fig_parity_grid("all_model_predictions_mp_to_jarvis.csv",
-                     "Predicted vs. true magnetic moment, MP$\\to$JARVIS zero-shot, all 15 models",
+    def _latest(stem):
+        for suffix in ("_v3", "_v2", ""):
+            p = PROJ / "data" / f"{stem}{suffix}.csv"
+            if p.exists():
+                return f"{stem}{suffix}.csv"
+        raise FileNotFoundError(stem)
+
+    mp2jv_csv = _latest("all_model_predictions_mp_to_jarvis")
+    jv2mp_csv = _latest("all_model_predictions_jarvis_to_mp")
+    n_models_csv = len([c for c in pd.read_csv(PROJ / "data" / mp2jv_csv, nrows=0).columns if c.startswith("pred_")])
+    fig_parity_grid(mp2jv_csv,
+                     f"Predicted vs. true magnetic moment, MP$\\to$JARVIS zero-shot, all {n_models_csv} models",
                      "fig_si_parity_grid_mp2jv")
-    fig_parity_grid("all_model_predictions_jarvis_to_mp.csv",
-                     "Predicted vs. true magnetic moment, JARVIS$\\to$MP zero-shot, all 15 models",
+    fig_parity_grid(jv2mp_csv,
+                     f"Predicted vs. true magnetic moment, JARVIS$\\to$MP zero-shot, all {n_models_csv} models",
                      "fig_si_parity_grid_jv2mp")
     print("ALL EXTENDED FIGURES DONE")
